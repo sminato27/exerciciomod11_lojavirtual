@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loja Virtual</title>
+  <meta name="description" content="Loja virtual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./main.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__content">
+      <a class="brand" href="#" aria-label="Página inicial">Loja<span>Virtual</span></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+      </nav>
+      <button class="cart" type="button" aria-label="Abrir carrinho">
+        🛒
+        <span id="cart-count" class="cart__count" aria-live="polite" aria-atomic="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="section section--about">
+      <div class="container about__grid">
+        <figure class="about__media">
+          <img
+            src="https://mapa-da-obra-producao.s3.amazonaws.com/wp-content/uploads/2017/11/84.png"
+            alt="Fachada da loja"
+            width="800"
+            height="800"
+            loading="lazy"
+          />
+          <figcaption class="sr-only">Imagem ilustrativa da loja</figcaption>
+        </figure>
+        <div class="about__text">
+          <h2>Sobre a loja</h2>
+          <p>
+            Bem-vindo à nossa Loja Virtual! Aqui você encontra produtos de qualidade com entrega rápida e atendimento diferenciado.
+            Trabalhamos com os melhores fornecedores para garantir a melhor experiência de compra.
+          </p>
+          <p>
+            Nosso layout é totalmente responsivo, pensado para funcionar perfeitamente no seu celular, tablet ou computador.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="section section--products">
+      <div class="container">
+        <h2>Produtos</h2>
+
+        <div class="products__grid">
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="https://images.tcdn.com.br/img/img_prod/450883/bola_de_futebol_de_campo_pro_spectrun_12_gomos_finta_18988_1_0fa671f54d1f1f4851c89a6cd4bec9df.jpg"
+                alt="Bola de Futebol"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Bola de Futebol</h3>
+              <p class="product-card__desc">Bola oficial costurada, ideal para campos de grama.</p>
+              <button class="btn" data-product="Bola de Futebol">Adicionar ao carrinho</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="https://bestpick.com.br/wp-content/uploads/2022/04/1CAM04TSFT112-front.jpg"
+                alt="Camiseta Esportiva"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Camiseta Esportiva</h3>
+              <p class="product-card__desc">Tecido leve e respirável para máximo conforto.</p>
+              <button class="btn" data-product="Camiseta Esportiva">Adicionar ao carrinho</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="https://imgnike-a.akamaihd.net/1920x1920/0283120L.jpg"
+                alt="Tênis de Corrida"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis de Corrida</h3>
+              <p class="product-card__desc">Amortecimento e estabilidade para longas distâncias.</p>
+              <button class="btn" data-product="Tênis de Corrida">Adicionar ao carrinho</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="https://images.tcdn.com.br/img/img_prod/1177008/garrafa_termica_800ml_inox_academia_ysla_verde_alma_genius_459_2_48a5745b5c224633933a16537e06b123.jpg"
+                alt="Garrafa Térmica"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Garrafa Térmica</h3>
+              <p class="product-card__desc">Mantém sua bebida gelada por horas.</p>
+              <button class="btn" data-product="Garrafa Térmica">Adicionar ao carrinho</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; <span id="year"></span> Loja Virtual. Todos os direitos reservados.</p>
+      <a href="#top" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>
